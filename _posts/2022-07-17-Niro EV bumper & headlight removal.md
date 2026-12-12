@@ -2,7 +2,7 @@
 title: Niro EV bumper & headlight removal
 date: 2022-07-17 18:34:01 +9:00
 categories: [Projects, Undergraduate research]
-tags: [Niro, Niro EV, EV, bumper, bumper removal, bumper disassembly, headlight, kia niro, Kia]
+tags: [니로, 니로 EV, EV, 범퍼, 범퍼 탈거, headlight, Kia]
 ---
 
 <h3>Note</h3>

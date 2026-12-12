@@ -2,7 +2,7 @@
 title: C++ internal compiler error 해결
 date: 2022-12-10 13:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [우분투, 리눅스, C++, 컴파일러, compiler, 스왑 메모리, swap, swapoff, swapfile]
+tags: [우분투, 리눅스, C++, 컴파일러, 스왑 메모리, swap, swapoff, swapfile]
 ---
 
 

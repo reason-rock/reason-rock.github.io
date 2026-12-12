@@ -2,7 +2,7 @@
 title: PSoC 시리즈 Modus toolbox에서 펌웨어 업그레이드 안될때
 date: 2024-12-27 20:53:11 +9:00
 categories: [Projects, Infineon]
-tags: [Infineon, PSoC, PSoC4, PSoC6, 인피니언, PSoC4100, PSoC6 AI, CY8CKIT-041S-MAX]
+tags: [Infineon, PSoC, PSoC4, PSoC6, PSoC4100, PSoC6 AI, CY8CKIT-041S-MAX]
 ---
 
 PSoC4100, PSoC6 AI 킷을 받아와 기본 예제를 빌드해 보았다.

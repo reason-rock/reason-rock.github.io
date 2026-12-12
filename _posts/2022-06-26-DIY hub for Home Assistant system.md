@@ -2,7 +2,7 @@
 title: DIY hub for Home Assistant system.
 date: 2022-06-26 14:57:10 +9:00
 categories: [Projects, IoT(Home Assistant)]
-tags: [3D printing, 3D modeling, Iot, HA, Home Assistant, Nest Hub, Google home]
+tags: [3D 프린팅, 3D 모델링, IoT, Home Assistant, Nest Hub, Google home]
 ---
 Although I established Google home voice control with Home assistant, I realized the need of intuitive touch control system.<br>
 The Nest Hub was Ideal, but my wallet is so empty that I should DIY.<br>

@@ -1,63 +1,29 @@
 ---
 layout: page
-title: Privacy Policy
+title: 개인정보처리방침
 icon: fas fa-user-shield
 order: 5
 permalink: /privacy-policy/
 ---
 
-Last updated: June 6, 2026
+최종 수정일 2026년 12월 4일
 
-At **reason_rock**, accessible from `https://reason-rock.github.io`, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by **reason_rock** and how we use it.
+reason_rock 블로그는 GitHub Pages에서 운영됩니다. 페이지를 열거나 댓글을 작성할 때 아래 외부 서비스가 각 서비스의 정책에 따라 정보를 처리할 수 있습니다.
 
-If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
+## 광고와 방문 통계
 
-## Log Files
+- **Google AdSense**는 광고를 제공하고 광고 성과를 측정하는 데 사용됩니다. 광고가 제공될 때 Google과 제3자 광고 파트너는 쿠키를 설정하거나 읽을 수 있으며, 웹 비콘, IP 주소, 브라우저 또는 기기 식별자를 사용해 정보를 수집할 수 있습니다. Google과 파트너는 이 사이트나 다른 사이트의 이전 방문 기록을 맞춤 광고에 사용할 수 있습니다. [Google이 파트너 사이트에서 수집한 데이터를 사용하는 방법](https://policies.google.com/technologies/partner-sites?hl=ko)
+- **Google Analytics**는 페이지 조회와 사이트 이용 통계를 집계하는 데 사용됩니다. Google은 이를 위해 쿠키 또는 유사 식별자를 사용할 수 있습니다. [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko)
+- **Hits.sh**는 사이드바에 일별 및 누적 페이지 조회수를 표시합니다. 배지를 불러올 때 브라우저가 Hits.sh에 직접 요청을 보내며, 이 요청에는 IP 주소 등 네트워크 요청 정보가 전달될 수 있습니다. [Hits.sh 서비스 설명](https://github.com/silentsoft/hits)
 
-This blog follows a standard procedure of using log files. These files log visitors when they visit websites. All hosting companies do this and a part of hosting services' analytics. The information collected by log files include internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring/exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analyzing trends, administering the site, tracking users' movement on the website, and gathering demographic information.
+## 호스팅과 댓글
 
-## Cookies and Web Beacons
+GitHub Pages는 블로그 페이지를 제공하며, Giscus 댓글은 GitHub Discussions를 사용합니다. 댓글을 작성하려면 GitHub 계정으로 로그인해야 하며, 작성한 댓글과 GitHub 사용자 이름은 공개될 수 있습니다. [GitHub 개인정보처리방침](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-Like any other website, **this blog** uses 'cookies'. These cookies are used to store information including visitors' preferences, and the pages on the website that the visitor accessed or visited. The information is used to optimize the users' experience by customizing our web page content based on visitors' browser type and/or other information.
+## 쿠키 및 광고 설정
 
-## Google AdSense
+브라우저 설정에서 쿠키를 삭제하거나 제3자 쿠키를 차단할 수 있습니다. Google 맞춤 광고는 [내 광고 센터](https://myadcenter.google.com/)에서 관리할 수 있습니다. Google Analytics 수집을 원하지 않는 경우 [Google Analytics 차단 브라우저 부가기능](https://tools.google.com/dlpage/gaoptout?hl=ko)을 사용할 수 있습니다.
 
-These third-party ad servers or ad networks use technologies like cookies, JavaScript, or Web Beacons that are used in their respective advertisements and links that appear on **this blog**, which are sent directly to users' browser. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit.
+## 문의
 
-Note that **this blog** has no access to or control over these cookies that are used by third-party advertisers.
-
-Google and its partners may use cookies to serve ads based on prior visits to this site or other websites. You can learn more about how Google uses data when you use partners' sites or apps at [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
-
-## Google Analytics
-
-We use Google Analytics to analyze the use of our website. Google Analytics gathers information about website use by means of cookies. The information gathered relating to our website is used to create reports about the use of our website. Google's privacy policy is available at: [https://www.google.com/policies/privacy/](https://www.google.com/policies/privacy/)
-
-## Comments (Giscus)
-
-We use Giscus, a comments system powered by GitHub Discussions, to allow visitors to comment on our posts. When you leave a comment, you are authenticated via your GitHub account. Giscus may collect data as described in the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement). We do not store your password or personal data directly on our servers.
-
-## Third Party Privacy Policies
-
-**This blog**'s Privacy Policy does not apply to other advertisers or websites. Thus, we are advising you to consult the respective Privacy Policies of these third-party ad servers for more detailed information. It may include their practices and instructions about how to opt-out of certain options.
-
-You can choose to disable cookies through your individual browser options. To know more detailed information about cookie management with specific web browsers, it can be found at the browsers' respective websites.
-
-## Children's Information
-
-Another part of our priority is adding protection for children while using the internet. We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.
-
-**This blog** does not knowingly collect any Personal Identifiable Information from children under the age of 13. If you think that your child provided this kind of information on our website, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records.
-
-## Online Privacy Policy Only
-
-This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in **this blog**. This policy is not applicable to any information collected offline or via channels other than this website.
-
-## Consent
-
-By using our website, you hereby consent to our Privacy Policy and agree to its Terms and Conditions.
-
-## Contact Us
-
-If you have any questions about this Privacy Policy, You can contact us:
-
-*   By email: reason_rock21@gmail.com
+이 방침이나 블로그의 개인정보 처리에 관한 문의는 [이메일](mailto:reason_rock21@gmail.com)로 보내주세요.

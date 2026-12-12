@@ -2,7 +2,7 @@
 title: Jetson Orin Nano 둘러보기
 date: 2024-05-18 20:53:11 +9:00
 categories: [Device Overview, Embedded]
-tags: [NVIDIA, ORIN, Jetson Nano, Jetson Orin Nano, 엔비디아, 젯슨, 젯슨나노, 오린]
+tags: [NVIDIA, ORIN, Jetson Nano, Jetson Orin Nano, Jetson]
 ---
 
 기존까지 Jetson Nano로 테스트하던 프로젝트를 본격적으로 진행하게 되며 Jetson Orin Nano을 사용해 볼 기회가 생겼다.

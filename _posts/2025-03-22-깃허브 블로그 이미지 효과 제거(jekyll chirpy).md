@@ -2,7 +2,7 @@
 title: 깃허브 블로그 이미지 효과 제거(jekyll chirpy)
 date:  2025-03-22 20:53:11 +9:00
 categories: [Projects, GitHub Blog]
-tags: [깃허브, 블로그, 깃블로그, 깃허브 블로그, Jekyll, Chripy, Jekyll-Chirpy, 무한로딩, 이미지, shimmer, shimmer effect]
+tags: [깃허브, 블로그, 깃허브 블로그, Jekyll, Chirpy, 무한로딩, 이미지, shimmer effect]
 ---
 
 어느 순간부터 이미지에 불빛이 번쩍거리는 효과가 들어가기 시작했다.

@@ -2,7 +2,7 @@
 title: "파이썬 from: can't read /var/mail/ 에러"
 date: 2023-11-28 22:53:11 +9:00
 categories: [Linux]
-tags: [python, pygame, var, Shebang, env]
+tags: [Python, pygame, var, Shebang, env]
 ---
 
 파이썬으로 ROS 퍼블리셔 짜는 중에
