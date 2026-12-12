@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 개인정보처리방침
-icon: fas fa-user-shield
+footer_only: true
 order: 5
 permalink: /privacy-policy/
 ---

@@ -1,0 +1,8 @@
+<iframe
+  title="{{ include.label | escape }}"
+  sandbox="allow-scripts"
+  loading="lazy"
+  height="{{ include.height }}"
+  style="width: 100%; border: 1px solid var(--main-border-color); border-radius: 0.5rem; background: white"
+  srcdoc="{{ include.example | strip | replace_first: '<head>', '<head><base href="about:srcdoc">' | escape }}"
+></iframe>

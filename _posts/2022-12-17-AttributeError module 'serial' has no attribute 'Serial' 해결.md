@@ -2,7 +2,7 @@
 title: AttributeError module 'serial' has no attribute 'Serial' 해결
 date: 2022-12-17 10:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [AttributeError, 시리얼, nmea, pyserial, PermissionError]
+tags: [시리얼, Python, pyserial]
 ---
 
 MRD-1000v2 설정 중에 혹시나 시리얼 모듈이 문제인가 싶어서 재설치 하고 뭐하고 이것저것 하다가 포기하고 잤던 다음날, 다른 GPS 에서는 잘 돌아갔던 nmea 패키지조차 켜지지 않았다.

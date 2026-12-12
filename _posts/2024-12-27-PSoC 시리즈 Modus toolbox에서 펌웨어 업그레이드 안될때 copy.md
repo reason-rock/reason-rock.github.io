@@ -2,16 +2,28 @@
 title: PSoC 시리즈 Modus toolbox에서 펌웨어 업그레이드 안될때
 date: 2024-12-27 20:53:11 +9:00
 categories: [Projects, Infineon]
-tags: [Infineon, PSoC, PSoC4, PSoC6, PSoC4100, PSoC6 AI, CY8CKIT-041S-MAX]
+tags: [PSoC, Infineon]
 ---
 
 PSoC4100, PSoC6 AI 킷을 받아와 기본 예제를 빌드해 보았다.
 빌드는 정상적으로 되는데 펌업이 되지 않았다.
 
-원인은 사용자명에 한글이 있었던 것으로 추정(레지스트리 편집으로 바꿔봤으나 잘 안됐다.)
-영문 계정명을 가진 다른 PC에서 정상적으로 되는것을 확인.
-윈도우를 언제 한번 밀어야지 라는 생각만 2년째...
+코드도 내가 짠 게 아니고 기본 예젠데...
 
-![Image](https://github.com/user-attachments/assets/1b5a7824-fd11-4499-bf5c-8a6c94b3c90f)
-![Image](https://github.com/user-attachments/assets/5cae35c5-b512-4b27-b197-e09802a20e7e)
-![Image](https://github.com/user-attachments/assets/7dba2678-bec1-4320-9961-a72492940933)
+여기서 말하는 펌업은 예제를 빌드해서 나온 결과물을 보드에 올리는 과정이다. 빌드까지 잘 됐으니 일단 ModusToolbox의 Console에서 Program을 눌렀을 때부터 어디서 에러가 나는지 봐야 한다.
+
+가령 프로젝트를 `C:\work`에 만들어놨다고 치자. 그럼 경로에 한글이 없을까?
+
+```bat
+echo %USERPROFILE%
+echo %TEMP%
+```
+
+윈도우에서 cmd를 열고 쳐보면 사용자 폴더와 임시 폴더가 어디 있는지 나온다. 프로젝트는 옮겨도 다른 파일을 여전히 사용자 폴더에서 가져다 쓸 수 있으니 에러가 난 줄에 찍힌 경로와 비교해 보면 된다.
+
+원인은 사용자명에 한글이 있었던 것으로 추정(레지스트리 편집으로 바꿔봤으나 잘 안됐다.)
+영문 계정명을 가진 다른 PC에서 정상적으로 되는 것을 확인.
+
+다만 PC를 통째로 바꿨으니 사용자명 때문이라고 확신할 수는 없다. 다시 해본다면 윈도우 밀기 전에 같은 PC에 영문 계정 하나 더 만들어서 같은 보드, 같은 예제로 해볼 듯.
+
+윈도우를 언제 한번 밀어야지 라는 생각만 2년째...

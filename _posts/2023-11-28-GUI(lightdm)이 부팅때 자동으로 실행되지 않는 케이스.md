@@ -2,7 +2,7 @@
 title: GUI(lightdm)이 부팅때 자동으로 실행되지 않는 케이스
 date: 2023-11-28 20:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [우분투, GUI, lightdm, systemctl, service, dpkg]
+tags: [우분투, lightdm]
 ---
 
 lightdm이 부팅 때 자동으로 실행되지 않아 알 수 없는 CLI 기반으로 부팅되어,

@@ -2,7 +2,7 @@
 title: Jekyll-Chripy 테마 활용 깃허브 블로그 만들기-1
 date: 2022-07-10 10:53:11 +9:00
 categories: [Projects, GitHub Blog]
-tags: [깃허브, 블로그, 깃허브 블로그, Jekyll, Chirpy]
+tags: [깃허브 블로그, Jekyll, Chirpy]
 ---
 
 <h1>Jekyll-Chripy 테마 활용 깃허브 블로그 만들기</h1>

@@ -2,7 +2,7 @@
 title: 깃허브 블로그 이미지 효과 제거(jekyll chirpy)
 date:  2025-03-22 20:53:11 +9:00
 categories: [Projects, GitHub Blog]
-tags: [깃허브, 블로그, 깃허브 블로그, Jekyll, Chirpy, 무한로딩, 이미지, shimmer effect]
+tags: [깃허브 블로그, Jekyll, Chirpy, CSS]
 ---
 
 어느 순간부터 이미지에 불빛이 번쩍거리는 효과가 들어가기 시작했다.
@@ -27,7 +27,8 @@ assets/css/jekyll-theme-chirpy.scss에
 **240403_내용추가**
 
 이 이후로 윈도우에서 커밋하니 레이아웃이 다 깨지는 문제가 발생.
-<img width="857" alt="Image" src="https://github.com/user-attachments/assets/b1d5a23e-f206-439c-bc73-f016145dec87" />
+이미지 효과 하나 없애려다 블로그 전체 레이아웃을 없애버렸다...
+
 커밋 로그를 보니 jekyll-theme-chirpy.scss 파일에 'production'이 ' production '으로 바껴있음.
 다시 원래대로 수정하고 ctrl + S를 누르니 다시 공백이 생김.
 vscode prettier 등의 자동 포맷팅 툴이 건드리는걸로 추정.

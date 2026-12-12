@@ -26,6 +26,11 @@
         {{- site.data.locales[include.lang].copyright.brief -}}
       </span>
     {% endif %}
+    {% for tab in site.tabs %}
+      {% if tab.footer_only %}
+        <span class="text-nowrap"> · <a href="{{ tab.url | relative_url }}">{{ tab.title }}</a></span>
+      {% endif %}
+    {% endfor %}
   </p>
 
   <p>

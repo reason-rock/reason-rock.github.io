@@ -2,7 +2,7 @@
 title: 크롬 'no longer matches that of your login keyring' 에러 해결
 date: 2023-11-26 20:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [우분투, chrome, whale, keyring, gnome]
+tags: [우분투, keyring]
 ---
 
 'the password you use to login to your computer no longer matches that of your login keyring'

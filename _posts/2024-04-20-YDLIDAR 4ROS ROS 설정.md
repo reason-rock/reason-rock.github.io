@@ -2,7 +2,7 @@
 title: YDLIDAR 4ROS ROS 설정
 date: 2024-04-20 20:53:11 +9:00
 categories: [Device Overview, LIDAR]
-tags: [LIDAR, 4ROS, ROS, YDLIDAR]
+tags: [ROS, LIDAR, YDLIDAR]
 ---
 
 지난번에 RPLIDAR를 사용해 본 것에 이어 YDLIDAR 사의 4ROS를 사용해 보게 되었다.

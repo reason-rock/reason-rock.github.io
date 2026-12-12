@@ -2,7 +2,7 @@
 title: 도전! SLAM 시리즈 4편 - LIO-SAM
 date: 2023-02-18 10:53:11 +9:00
 categories: [Projects(Ko), SLAM]
-tags: [SLAM, LIDAR, velodyne, LIO-SAM, liorf]
+tags: [LIO-SAM, SLAM, LIDAR, Ouster]
 ---
 
 Ouster 라이다의 특징이 imu가 내장되어 있다는 것임을 들었기에, 다른 SLAM기법들 보다 IMU를 함께 사용하는 방식을 꼭 한번 해보고 싶다고 생각했었다.

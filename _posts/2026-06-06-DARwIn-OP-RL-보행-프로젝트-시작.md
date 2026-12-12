@@ -2,7 +2,7 @@
 title: DARwIn-OP RL 보행 프로젝트 시작
 date: 2026-06-06 23:20:00 +9:00
 categories: [Projects, Robotics]
-tags: [DARwIn-OP, Reinforcement Learning, Isaac Lab, Sim-to-Real, Humanoid Robot]
+tags: [DARwIn-OP, 로봇, Reinforcement Learning, Jetson]
 ---
 
 최근 어릴적 꿈의 로봇이었던 DARwIn-OP를 우연찮게 만지게 될 기회가 생겼다.

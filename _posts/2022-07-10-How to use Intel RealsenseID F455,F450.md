@@ -2,7 +2,7 @@
 title: Simple tutorial for Intel RealsenseID F455/F450
 date: 2022-07-10 13:34:11 +9:00	
 categories: [Projects, RealsenseID]
-tags: [Intel Realsense, RSID, F450, F455, Face authentication, authentication, 얼굴인식]
+tags: [Intel Realsense, 얼굴인식, RSID]
 ---
 It seemed that the general 'Intel realsense SDK' is not compatible with RealSenseID(after this, referred to as RSID)<br>
 So we need to use RSID SDK from [https://github.com/IntelRealSense/RealSenseID](https://github.com/IntelRealSense/RealSenseID)

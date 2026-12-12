@@ -2,7 +2,7 @@
 title: RSID와 OpenCV 활용 출입감지시스템
 date: 2022-08-14 12:34:01 +9:00
 categories: [Projects, RealsenseID]
-tags: [Intel Realsense, 인텔, 얼굴인식, RSID, F450, F455, Face authentication, authentication]
+tags: [Intel Realsense, 얼굴인식, OpenCV]
 ---
 
 

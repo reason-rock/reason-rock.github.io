@@ -2,7 +2,7 @@
 title: Niro EV instrument cluster disassembly
 date: 2022-09-11 18:34:01 +9:00
 categories: [Projects, Undergraduate research]
-tags: [니로, 니로 EV, EV, 계기판, 계기판 탈거, Kia]
+tags: [니로 EV, 계기판]
 ---
 
 <h3>Note</h3>

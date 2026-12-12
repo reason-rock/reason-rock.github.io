@@ -2,7 +2,7 @@
 title: 우분투 Error mounting /dev/~ 해결
 date: 2022-11-27 10:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [우분투, 리눅스, 마운트, 외장하드, usb, ntfsfix]
+tags: [우분투, 외장하드, ntfsfix]
 ---
 
 어느날 갑자기 외장하드를 우분투에 연결하니

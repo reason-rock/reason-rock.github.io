@@ -2,7 +2,7 @@
 title: Ubuntu default program setting
 date: 2022-07-12 0:13:01 +9:00
 categories: [Linux, Ubuntu]
-tags: [리눅스, 우분투, 기본 프로그램, Python, VS Code, 우분투 20.04]
+tags: [우분투, 기본 프로그램, Python, VS Code]
 ---
 
 To open the python file on the Linux system, there was inconvenient to open with Vscode because ubuntu basically opened the file with a text editor.

@@ -2,7 +2,7 @@
 title: NUMA node read from SysFS had negative value -1 에러
 date: 2023-03-16 22:53:11 +9:00
 categories: [Linux, Ubuntu]
-tags: [우분투, 리눅스, 마운트, 외장하드, usb, ntfsfix]
+tags: [TensorFlow, NVIDIA, 기계학습]
 ---
 
 해당 에러는 GAN이 한창 쏟아져 나올때 와! 그림! 와! 채색!이라는 생각에 그림 똥손이던 나도 기계의 힘을 빌리면 금손이 될 수 있을까 라는 행복회로로 포켓몬 채색 GAN을 돌려보기 위해 삽질했던 과정이다.

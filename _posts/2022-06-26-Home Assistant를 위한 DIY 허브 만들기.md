@@ -2,7 +2,7 @@
 title: Home Assistant를 위한 DIY 허브 만들기
 date: 2022-06-26 10:57:10 +9:00
 categories: [Projects, IoT(Home Assistant)]
-tags: [3D 프린팅, 3D 모델링, IoT, Home Assistant, 스마트폰 상시전원 개조, 상시전원, 스마트폰, 스마트폰 배터리, Nest Hub]
+tags: [Home Assistant, IoT, 3D 프린팅, Nest Hub]
 ---
 HA를 구축하고 구글홈 음성인식까지 연동하였으나 직관적인 제어는 역시 터치가 편하다는 것을 느끼고, 네스트 허브를 살지 말지 고민하다 직접 만들어보기로 했다.<br>
 
